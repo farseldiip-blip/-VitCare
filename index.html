@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PetCare Veterinary Clinic — Premium veterinary care for your beloved pets. Expert veterinarians, modern equipment, and compassionate care.">
+  <meta name="keywords" content="veterinary clinic, pet care, animal hospital, vet near me, pet surgery, vaccination">
+  <meta name="author" content="PetCare Veterinary Clinic">
+  <title>PetCare Veterinary Clinic — Premium Veterinary Care</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__paw" viewBox="0 0 100 100" width="64" height="64">
+        <circle cx="30" cy="20" r="10" fill="currentColor"/>
+        <circle cx="55" cy="12" r="10" fill="currentColor"/>
+        <circle cx="75" cy="28" r="10" fill="currentColor"/>
+        <circle cx="18" cy="42" r="10" fill="currentColor"/>
+        <ellipse cx="50" cy="62" rx="22" ry="18" fill="currentColor"/>
+      </svg>
+      <span class="loader__text">PetCare</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__brand" aria-label="PetCare Home">
+        <svg class="navbar__logo-icon" viewBox="0 0 40 40" width="36" height="36">
+          <circle cx="12" cy="8" r="4" fill="currentColor"/>
+          <circle cx="22" cy="5" r="4" fill="currentColor"/>
+          <circle cx="30" cy="12" r="4" fill="currentColor"/>
+          <circle cx="7" cy="18" r="4" fill="currentColor"/>
+          <ellipse cx="20" cy="26" rx="10" ry="8" fill="currentColor"/>
+        </svg>
+        <span class="navbar__brand-text">PetCare</span>
+      </a>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="#hero" class="navbar__link active">Home</a></li>
+        <li><a href="#about" class="navbar__link">About</a></li>
+        <li><a href="#services" class="navbar__link">Services</a></li>
+        <li><a href="#why" class="navbar__link">Why Us</a></li>
+        <li><a href="#projects" class="navbar__link">Projects</a></li>
+        <li><a href="#doctors" class="navbar__link">Doctors</a></li>
+        <li><a href="#testimonials" class="navbar__link">Testimonials</a></li>
+        <li><a href="#faq" class="navbar__link">FAQ</a></li>
+        <li><a href="#contact" class="navbar__link">Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#appointment" class="btn btn--primary navbar__cta">Book Appointment</a>
+        <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero__bg-shapes" aria-hidden="true">
+      <div class="hero__shape hero__shape--1"></div>
+      <div class="hero__shape hero__shape--2"></div>
+      <div class="hero__shape hero__shape--3"></div>
+    </div>
+    <div class="hero__paw-glass" aria-hidden="true">
+      <svg viewBox="0 0 400 400" width="400" height="400">
+        <circle cx="120" cy="80" r="40" fill="currentColor"/>
+        <circle cx="220" cy="50" r="40" fill="currentColor"/>
+        <circle cx="300" cy="110" r="40" fill="currentColor"/>
+        <circle cx="70" cy="170" r="40" fill="currentColor"/>
+        <ellipse cx="200" cy="250" rx="90" ry="70" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <div class="container hero__container">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Welcome to PetCare</span>
+        <h1 class="hero__title">
+          Professional Veterinary Care For Your <span class="hero__title-accent">Beloved Pets</span>
+        </h1>
+        <p class="hero__description">
+          Where compassion meets precision. Our team of board-certified veterinarians delivers personalized care using state-of-the-art diagnostics — because your pet deserves nothing less than extraordinary.
+        </p>
+        <div class="hero__buttons">
+          <a href="#appointment" class="btn btn--primary btn--lg ripple-btn">
+            <i class="fa-regular fa-calendar-check"></i> Book Appointment
+          </a>
+          <a href="tel:+1234567890" class="btn btn--outline btn--lg ripple-btn">
+            <i class="fa-solid fa-phone"></i> Emergency Call
+          </a>
+        </div>
+        <div class="hero__badges">
+          <div class="hero__badge">
+            <i class="fa-solid fa-clock"></i>
+            <span>24/7 Emergency</span>
+          </div>
+          <div class="hero__badge">
+            <i class="fa-solid fa-award"></i>
+            <span>Certified Doctors</span>
+          </div>
+          <div class="hero__badge">
+            <i class="fa-solid fa-microscope"></i>
+            <span>Modern Equipment</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__image-wrapper">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&h=600&fit=crop&crop=faces" alt="Happy golden retriever at the veterinary clinic" class="hero__image" loading="eager" width="500" height="600" decoding="async">
+          <div class="hero__image-glow"></div>
+        </div>
+        <div class="hero__float-card hero__float-card--rating" data-parallax="0.05">
+          <i class="fa-solid fa-star"></i>
+          <div>
+            <strong>4.9</strong>
+            <small>Patient Rating</small>
+          </div>
+        </div>
+        <div class="hero__float-card hero__float-card--pets" data-parallax="0.08">
+          <i class="fa-solid fa-paw"></i>
+          <div>
+            <strong>2,500+</strong>
+            <small>Happy Pets</small>
+          </div>
+        </div>
+        <div class="hero__float-card hero__float-card--emergency" data-parallax="0.03">
+          <i class="fa-solid fa-truck-medical"></i>
+          <div>
+            <strong>24/7</strong>
+            <small>Emergency</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="Clinic statistics">
+    <div class="container stats__container">
+      <div class="stats__item" data-aos="fade-up" data-aos-delay="0">
+        <span class="stats__number" data-count="2500">0</span><span class="stats__suffix">+</span>
+        <span class="stats__label">Happy Pets</span>
+      </div>
+      <div class="stats__item" data-aos="fade-up" data-aos-delay="100">
+        <span class="stats__number" data-count="12">0</span><span class="stats__suffix">+</span>
+        <span class="stats__label">Years Experience</span>
+      </div>
+      <div class="stats__item" data-aos="fade-up" data-aos-delay="200">
+        <span class="stats__number" data-count="15">0</span><span class="stats__suffix">+</span>
+        <span class="stats__label">Veterinary Specialists</span>
+      </div>
+      <div class="stats__item" data-aos="fade-up" data-aos-delay="300">
+        <span class="stats__number stats__number--text">24/7</span>
+        <span class="stats__label">Emergency Care</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about section">
+    <div class="container about__container">
+      <div class="about__image-col" data-aos="fade-right" data-aos-duration="800">
+        <div class="about__image-wrapper">
+          <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=500&h=625&fit=crop" alt="Veterinarian examining a cat with care" class="about__image" loading="lazy" width="500" height="625" decoding="async">
+          <div class="about__image-accent"></div>
+        </div>
+        <div class="about__experience-badge">
+          <span class="about__experience-number">12+</span>
+          <span class="about__experience-text">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about__content-col" data-aos="fade-left" data-aos-duration="800">
+        <span class="section__eyebrow">About Us</span>
+        <h2 class="section__title">Compassionate Care Backed By Science</h2>
+        <p class="about__text">
+          At PetCare, we believe every animal deserves access to world-class veterinary medicine. Since 2012, our team has combined clinical expertise with genuine empathy — because we know that behind every patient is a family who trusts us with someone they love.
+        </p>
+        <div class="about__features">
+          <div class="about__feature">
+            <div class="about__feature-icon"><i class="fa-solid fa-user-doctor"></i></div>
+            <div>
+              <h4>Experienced Veterinarians</h4>
+              <p>Board-certified specialists with advanced training across disciplines.</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <div class="about__feature-icon"><i class="fa-solid fa-x-ray"></i></div>
+            <div>
+              <h4>Advanced Equipment</h4>
+              <p>Digital radiography, ultrasound, in-house lab, and surgical suites.</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <div class="about__feature-icon"><i class="fa-solid fa-heart"></i></div>
+            <div>
+              <h4>Pet-Friendly Environment</h4>
+              <p>Low-stress handling techniques and comfort-first design throughout.</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <div class="about__feature-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            <div>
+              <h4>Affordable Care</h4>
+              <p>Transparent pricing and flexible payment options for every budget.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#appointment" class="btn btn--primary btn--lg ripple-btn">
+          <i class="fa-regular fa-calendar-check"></i> Book Appointment
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">What We Offer</span>
+        <h2 class="section__title">Comprehensive Veterinary Services</h2>
+        <p class="section__subtitle">From routine wellness to specialized surgery, we provide the full spectrum of veterinary care under one roof.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-stethoscope"></i></div>
+          <h3 class="service-card__title">General Checkup</h3>
+          <p class="service-card__text">Thorough wellness exams with nose-to-tail assessments and preventive health planning.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-syringe"></i></div>
+          <h3 class="service-card__title">Vaccinations</h3>
+          <p class="service-card__text">Core and lifestyle vaccines tailored to your pet's risk profile and travel needs.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-kit-medical"></i></div>
+          <h3 class="service-card__title">Pet Surgery</h3>
+          <p class="service-card__text">Soft tissue, orthopedic, and minimally invasive procedures with full monitoring.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-tooth"></i></div>
+          <h3 class="service-card__title">Dental Care</h3>
+          <p class="service-card__text">Professional cleaning, extractions, and oral health assessments under safe anesthesia.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-scissors"></i></div>
+          <h3 class="service-card__title">Pet Grooming</h3>
+          <p class="service-card__text">Full-service grooming with breed-specific styling, nail trims, and therapeutic baths.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-vials"></i></div>
+          <h3 class="service-card__title">Laboratory Tests</h3>
+          <p class="service-card__text">In-house bloodwork, urinalysis, and cytology with same-day results.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+          <h3 class="service-card__title">Pet Pharmacy</h3>
+          <p class="service-card__text">On-site pharmacy with prescription medications, supplements, and preventive products.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-truck-medical"></i></div>
+          <h3 class="service-card__title">Emergency Care</h3>
+          <p class="service-card__text">Round-the-clock emergency response with rapid triage and critical care capabilities.</p>
+          <a href="#appointment" class="service-card__link">Book now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="why section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">Why PetCare</span>
+        <h2 class="section__title">Why Families Trust Us</h2>
+        <p class="section__subtitle">We do not just treat animals — we build lasting relationships with the families who love them.</p>
+      </div>
+      <div class="why__grid">
+        <div class="why-card">
+          <div class="why-card__icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <h3 class="why-card__title">Experienced Doctors</h3>
+          <p class="why-card__text">Our veterinarians hold advanced certifications and bring decades of combined clinical experience.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon"><i class="fa-solid fa-microscope"></i></div>
+          <h3 class="why-card__title">Modern Equipment</h3>
+          <p class="why-card__text">Digital X-ray, ultrasound, endoscopy, and in-house laboratory for accurate, fast diagnostics.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon"><i class="fa-solid fa-tags"></i></div>
+          <h3 class="why-card__title">Affordable Prices</h3>
+          <p class="why-card__text">Competitive pricing with transparent estimates — no surprise bills, ever.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon"><i class="fa-solid fa-clock"></i></div>
+          <h3 class="why-card__title">Emergency Support</h3>
+          <p class="why-card__text">24/7 emergency line with on-call veterinarians ready to respond at any hour.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h3 class="why-card__title">Friendly Staff</h3>
+          <p class="why-card__text">Warm, patient team members who understand that a vet visit can be stressful for pets and owners alike.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3 class="why-card__title">Personalized Care</h3>
+          <p class="why-card__text">Every treatment plan is tailored to your pet's breed, age, lifestyle, and health history.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery / Projects -->
+  <section id="projects" class="gallery section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">Projects</span>
+        <h2 class="section__title">Our Projects</h2>
+        <p class="section__subtitle">Take a look at our facility — designed for comfort, built for excellence.</p>
+      </div>
+      <div class="gallery__grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="gallery__item gallery__item--wide" data-gallery="0">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=375&fit=crop" alt="Modern veterinary examination room" loading="lazy" width="600" height="375" decoding="async">
+          <div class="gallery__overlay">
+            <i class="fa-solid fa-expand"></i>
+            <span>Examination Room</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-gallery="1">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&h=320&fit=crop" alt="Happy dogs playing" loading="lazy" width="400" height="320" decoding="async">
+          <div class="gallery__overlay">
+            <i class="fa-solid fa-expand"></i>
+            <span>Happy Patients</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-gallery="2">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&h=320&fit=crop" alt="Cat in recovery" loading="lazy" width="400" height="320" decoding="async">
+          <div class="gallery__overlay">
+            <i class="fa-solid fa-expand"></i>
+            <span>Recovery Suite</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-gallery="3">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=400&h=320&fit=crop" alt="Dog with owner at clinic" loading="lazy" width="400" height="320" decoding="async">
+          <div class="gallery__overlay">
+            <i class="fa-solid fa-expand"></i>
+            <span>Comfort Zone</span>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--wide" data-gallery="4">
+          <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=600&h=375&fit=crop" alt="Veterinary surgery suite" loading="lazy" width="600" height="375" decoding="async">
+          <div class="gallery__overlay">
+            <i class="fa-solid fa-expand"></i>
+            <span>Surgical Suite</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-label="Image preview" aria-hidden="true">
+      <button class="lightbox__close" aria-label="Close lightbox"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox__prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="lightbox__next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="lightbox__content">
+        <img src="" alt="" class="lightbox__image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section id="doctors" class="doctors section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">Our Team</span>
+        <h2 class="section__title">Meet Our Veterinarians</h2>
+        <p class="section__subtitle">Dedicated professionals who combine medical excellence with genuine love for animals.</p>
+      </div>
+      <div class="doctors__grid">
+        <div class="doctor-card">
+          <div class="doctor-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=350&h=440&fit=crop&crop=faces" alt="Dr. Sarah Mitchell" class="doctor-card__image" loading="lazy" width="350" height="440" decoding="async">
+            <div class="doctor-card__overlay">
+              <div class="doctor-card__social">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Sarah Mitchell</h3>
+            <span class="doctor-card__specialty">Chief Veterinarian</span>
+            <span class="doctor-card__experience"><i class="fa-solid fa-briefcase"></i> 14 years experience</span>
+            <a href="#appointment" class="btn btn--primary btn--sm ripple-btn">Book Appointment</a>
+          </div>
+        </div>
+        <div class="doctor-card">
+          <div class="doctor-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=350&h=440&fit=crop&crop=faces" alt="Dr. James Carter" class="doctor-card__image" loading="lazy" width="350" height="440" decoding="async">
+            <div class="doctor-card__overlay">
+              <div class="doctor-card__social">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. James Carter</h3>
+            <span class="doctor-card__specialty">Surgery Specialist</span>
+            <span class="doctor-card__experience"><i class="fa-solid fa-briefcase"></i> 10 years experience</span>
+            <a href="#appointment" class="btn btn--primary btn--sm ripple-btn">Book Appointment</a>
+          </div>
+        </div>
+        <div class="doctor-card">
+          <div class="doctor-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=350&h=440&fit=crop&crop=faces" alt="Dr. Emily Rodriguez" class="doctor-card__image" loading="lazy" width="350" height="440" decoding="async">
+            <div class="doctor-card__overlay">
+              <div class="doctor-card__social">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Emily Rodriguez</h3>
+            <span class="doctor-card__specialty">Dental & Internal Medicine</span>
+            <span class="doctor-card__experience"><i class="fa-solid fa-briefcase"></i> 8 years experience</span>
+            <a href="#appointment" class="btn btn--primary btn--sm ripple-btn">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">Testimonials</span>
+        <h2 class="section__title">What Pet Parents Say</h2>
+        <p class="section__subtitle">Real stories from families who trust us with their beloved companions.</p>
+      </div>
+      <div class="swiper testimonials__swiper" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">"Dr. Mitchell saved our dog Max's life after a very serious condition. The entire team was compassionate, professional, and kept us informed every step of the way. We cannot recommend PetCare enough."</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=faces" alt="Jessica T." class="testimonial-card__avatar" loading="lazy" width="48" height="48" decoding="async">
+                <div>
+                  <strong class="testimonial-card__name">Jessica Thompson</strong>
+                  <span class="testimonial-card__pet">Max's mom</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">"The dental work they did on our cat Luna was flawless. She recovered faster than expected and was back to her playful self within days. The pricing was transparent and fair — no hidden fees."</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=faces" alt="Marcus R." class="testimonial-card__avatar" loading="lazy" width="48" height="48" decoding="async">
+                <div>
+                  <strong class="testimonial-card__name">Marcus Rivera</strong>
+                  <span class="testimonial-card__pet">Luna's dad</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">"We bring both our golden retriever and our parrot here. The staff genuinely love animals and it shows. Our pets actually get excited when we pull into the parking lot. That says everything."</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=faces" alt="Sarah L." class="testimonial-card__avatar" loading="lazy" width="48" height="48" decoding="async">
+                <div>
+                  <strong class="testimonial-card__name">Sarah Lee</strong>
+                  <span class="testimonial-card__pet">Coco & Pixel's mom</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">"Emergency care at 2 AM on a Sunday — and they were incredible. Fast triage, clear communication, and our puppy was stabilized within minutes. This team truly goes above and beyond."</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=faces" alt="David K." class="testimonial-card__avatar" loading="lazy" width="48" height="48" decoding="async">
+                <div>
+                  <strong class="testimonial-card__name">David Kim</strong>
+                  <span class="testimonial-card__pet">Bruno's dad</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq section">
+    <div class="container faq__container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">Questions</span>
+        <h2 class="section__title">Frequently Asked</h2>
+      </div>
+      <div class="faq__list" data-aos="fade-up" data-aos-delay="100">
+        <div class="faq-item">
+          <button class="faq-item__trigger" aria-expanded="false">
+            <span>How do I book an appointment?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-item__content" aria-hidden="true">
+            <p>You can book online through our appointment form, call us directly at +1 (234) 567-890, or walk in during clinic hours. Online bookings are confirmed within one hour during business hours.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__trigger" aria-expanded="false">
+            <span>Do you offer emergency care after hours?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-item__content" aria-hidden="true">
+            <p>Yes. Our emergency line operates 24/7, including weekends and holidays. Call +1 (234) 567-891 and an on-call veterinarian will assist you immediately.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__trigger" aria-expanded="false">
+            <span>What is the recommended vaccination schedule?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-item__content" aria-hidden="true">
+            <p>Puppies and kittens begin their vaccine series at 6–8 weeks with boosters every 3–4 weeks until 16 weeks. Adult pets receive annual boosters. We customize schedules based on lifestyle and risk factors during your visit.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__trigger" aria-expanded="false">
+            <span>Do you treat exotic pets?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-item__content" aria-hidden="true">
+            <p>We welcome birds, rabbits, reptiles, and small mammals. Our team includes practitioners with exotic animal experience. Contact us to discuss your pet's specific needs.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__trigger" aria-expanded="false">
+            <span>What payment methods do you accept?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-item__content" aria-hidden="true">
+            <p>We accept all major credit cards, debit cards, cash, and pet insurance claims. We also offer payment plans through CareCredit for qualifying treatments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment" class="appointment section">
+    <div class="container appointment__container">
+      <div class="appointment__info" data-aos="fade-right" data-aos-duration="800">
+        <span class="section__eyebrow section__eyebrow--light">Get In Touch</span>
+        <h2 class="section__title section__title--light">Book Your Visit</h2>
+        <p class="appointment__description">
+          Schedule an appointment online and our team will confirm your visit within the hour. For urgent concerns, call our emergency line directly.
+        </p>
+        <div class="appointment__details">
+          <div class="appointment__detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Visit Us</strong>
+              <span>123 Veterinary Lane, Pet City, PC 10001</span>
+            </div>
+          </div>
+          <div class="appointment__detail">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Call Us</strong>
+              <span>+1 (234) 567-890</span>
+            </div>
+          </div>
+          <div class="appointment__detail">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong>Working Hours</strong>
+              <span>Mon - Sat: 8:00 AM - 8:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="appointment__form-wrapper" data-aos="fade-left" data-aos-duration="800">
+        <form id="appointment-form" class="appointment__form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="owner-name">Owner Name</label>
+              <input type="text" id="owner-name" name="ownerName" placeholder="John Smith" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567-890" required>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="pet-name">Pet Name</label>
+              <input type="text" id="pet-name" name="petName" placeholder="Buddy" required>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pet-type">Pet Type</label>
+              <select id="pet-type" name="petType" required>
+                <option value="" disabled selected>Select pet type</option>
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+                <option value="bird">Bird</option>
+                <option value="rabbit">Rabbit</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="preferred-date">Preferred Date</label>
+              <input type="date" id="preferred-date" name="preferredDate" required>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="preferred-time">Preferred Time</label>
+              <select id="preferred-time" name="preferredTime" required>
+                <option value="" disabled selected>Select time</option>
+                <option value="08:00">8:00 AM</option>
+                <option value="09:00">9:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="14:00">2:00 PM</option>
+                <option value="15:00">3:00 PM</option>
+                <option value="16:00">4:00 PM</option>
+                <option value="17:00">5:00 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="19:00">7:00 PM</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <input type="text" id="message" name="message" placeholder="Brief description of your concern">
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full ripple-btn">
+            <i class="fa-regular fa-calendar-check"></i> Confirm Appointment
+          </button>
+        </form>
+        <div id="form-success" class="appointment__success" hidden>
+          <div class="appointment__success-icon">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h3>Appointment Confirmed</h3>
+          <p>We will reach out shortly to confirm your visit. Thank you for choosing PetCare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__eyebrow">Get In Touch</span>
+        <h2 class="section__title">Contact Us</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__cards" data-aos="fade-right" data-aos-duration="800">
+          <div class="contact-card">
+            <div class="contact-card__icon"><i class="fa-solid fa-phone"></i></div>
+            <h4>Phone</h4>
+            <a href="tel:+1234567890">+1 (234) 567-890</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/1234567890" target="_blank" rel="noopener">+1 (234) 567-890</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon"><i class="fa-solid fa-envelope"></i></div>
+            <h4>Email</h4>
+            <a href="mailto:hello@petcareclinic.com">hello@petcareclinic.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h4>Address</h4>
+            <span>123 Veterinary Lane<br>Pet City, PC 10001</span>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon"><i class="fa-solid fa-clock"></i></div>
+            <h4>Working Hours</h4>
+            <span>Mon – Sat: 8 AM – 8 PM<br>Sunday: Emergency only</span>
+          </div>
+          <div class="contact-card contact-card--emergency">
+            <div class="contact-card__icon"><i class="fa-solid fa-truck-medical"></i></div>
+            <h4>Emergency</h4>
+            <a href="tel:+1234567891">+1 (234) 567-891</a>
+          </div>
+        </div>
+        <div class="contact__map" data-aos="fade-left" data-aos-duration="800">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-73.99037068459418!3d40.74011477932734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sGoogle!5e0!3m2!1sen!2sus!4v1635959562000!5m2!1sen!2sus" title="PetCare Clinic Location" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo" aria-label="PetCare Home">
+            <svg viewBox="0 0 40 40" width="32" height="32">
+              <circle cx="12" cy="8" r="4" fill="currentColor"/>
+              <circle cx="22" cy="5" r="4" fill="currentColor"/>
+              <circle cx="30" cy="12" r="4" fill="currentColor"/>
+              <circle cx="7" cy="18" r="4" fill="currentColor"/>
+              <ellipse cx="20" cy="26" rx="10" ry="8" fill="currentColor"/>
+            </svg>
+            <span>PetCare</span>
+          </a>
+          <p>Premium veterinary care built on science, compassion, and trust. Serving families and their beloved pets since 2012.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Our Team</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">General Checkup</a></li>
+            <li><a href="#services">Vaccinations</a></li>
+            <li><a href="#services">Pet Surgery</a></li>
+            <li><a href="#services">Dental Care</a></li>
+            <li><a href="#services">Emergency Care</a></li>
+          </ul>
+        </div>
+        <div class="footer__newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get pet care tips and clinic news delivered to your inbox.</p>
+          <form class="footer__newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Your email" required aria-label="Email for newsletter">
+            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 PetCare Veterinary Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
